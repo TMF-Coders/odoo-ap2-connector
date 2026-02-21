@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+# Payment models and utils inherit their access from the base payment module.
+# No new specific AP2 model requires separate security access definition at this MVP stage.

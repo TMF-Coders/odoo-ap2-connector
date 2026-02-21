@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="payment_provider_ap2" model="payment.provider">
+            <field name="name">Agentic Payment Protocol 2 (UCP)</field>
+            <field name="code">ap2</field>
+            <field name="state">test</field>
+            <field name="ap2_merchant_id">demo_ucp_merchant_id</field>
+            <field name="ap2_public_key">-----BEGIN PUBLIC KEY-----
+YOUR_PUBLIC_KEY_HERE
+-----END PUBLIC KEY-----</field>
+            <field name="redirect_form_view_id" eval="False"/>
+        </record>
+    </data>
+</odoo>

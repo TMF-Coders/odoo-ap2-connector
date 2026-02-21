@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="payment_provider_form_ap2" model="ir.ui.view">
+        <field name="name">payment.provider.form.ap2</field>
+        <field name="model">payment.provider</field>
+        <field name="inherit_id" ref="payment.payment_provider_form"/>
+        <field name="arch" type="xml">
+            <group name="provider_credentials" position="inside">
+                <group invisible="code != 'ap2'">
+                    <field name="ap2_merchant_id" required="code == 'ap2'"/>
+                    <field name="ap2_public_key" required="code == 'ap2'" password="True"/>
+                </group>
+            </group>
+        </field>
+    </record>
+</odoo>
