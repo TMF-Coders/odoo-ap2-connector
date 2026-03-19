@@ -15,8 +15,12 @@ Key Features:
 - Seamless integration with `ucp_connector`.
     """,
     'author': "TMFCoders SL",
+    'website': "https://tmfcoders.com",
     'category': 'Sales/Sales',
     'version': '19.0.1.0.0',
+    'price': 49.00,
+    'currency': 'EUR',
+    'license': 'OPL-1',
     'depends': ['payment', 'sale'],
     'external_dependencies': {
         'python': ['PyJWT', 'cryptography'],
@@ -28,5 +32,4 @@ Key Features:
     ],
     'installable': True,
     'application': False,
-    'license': 'OPL-1',
 }
